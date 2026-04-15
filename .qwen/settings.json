@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir *)",
+      "Bash(npm install)",
+      "Bash(npx *)",
+      "Bash(taskkill *)",
+      "Bash(del *)"
+    ]
+  },
+  "$version": 3
+}

@@ -1,0 +1,9 @@
+{
+  "textures": {
+    "player": "textures/player.png",
+    "enemy": "textures/enemy.png",
+    "boss": "textures/boss.png",
+    "bullet": "textures/bullet.png",
+    "pickup": "textures/pickup.png"
+  }
+}
